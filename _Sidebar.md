@@ -8,3 +8,4 @@ Welkom in mijn wiki van de INK Client-case! Hier houd ik mijn hele proces bij.
 
 [~ Intergreren 🌸](https://github.com/anoukbruinn/INK-client-case/wiki/Integreren)
 
+[~ Testen 🌸](https://github.com/anoukbruinn/INK-client-case/wiki/Testen)
