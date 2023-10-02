@@ -21,6 +21,12 @@ Aan de hand van de briefing hebben wijeen debriefing geschreven met hierin alle 
 
 [Debriefing - INK - LamaLama.pdf](https://github.com/anoukbruinn/INK/files/12762210/Debriefing.-.INK.-.LamaLama.pdf)
 
+### Userstories
+
+Er zijn 3 userstories. De userstories waar wij aan gaan werken is: [Refactor static prototype to a dynamic website](https://github.com/fdnd-agency/INK/issues/1) en: [As a user I want to learn more about the storie of INK, so that I can decide to become a sponsor](https://github.com/fdnd-agency/INK/issues/2)
+
+<img width="1231" alt="Scherm­afbeelding 2023-10-02 om 10 44 05" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/ddd1d0ac-4895-4dd0-8304-ef4a5793db7a">
+
 
 ### Teamcanvas
 <img width="700" alt="Scherm­afbeelding 2023-09-29 om 09 41 54" src="https://github.com/anoukbruinn/INK/assets/112856687/94a8a16d-7311-40fb-8e9b-22a14b85e0f0">
