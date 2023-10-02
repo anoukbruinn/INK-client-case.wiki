@@ -37,9 +37,12 @@ Er zijn 3 userstories. De userstories waar wij aan gaan werken is: [Refactor sta
 
 ### Datamodel
 
+<img width="700" alt="Scherm­afbeelding 2023-10-02 om 11 01 08" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/ba8851ed-90bb-4b2c-b500-52c0292331a2">
+
+
+
 ### Styleguide
 
-
-<img width="500" alt="Scherm­afbeelding 2023-09-29 om 09 37 31" src="https://github.com/anoukbruinn/INK/assets/112856687/edcb9a31-380e-4295-9357-0b9e821c5149">
+<img width="700" alt="Scherm­afbeelding 2023-09-29 om 09 37 31" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/f2b563cd-be7c-4a7d-9a89-a981f225f744">
 
 In de styleguide staan alle codes van de kleuren die wij gaan gebruiken. Daarnaast staan hier alle iconen, buttons, logo en de typografie in.
