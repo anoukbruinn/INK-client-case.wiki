@@ -2,6 +2,10 @@
 
 ***
 
+## Design challenge
+
+Ontwerp en ontwikkel een website voor INK waarin het verhaal van INK goed wordt overgebracht. Op de website moeten sponsors zich kunnen aanmelden.
+
 ### Briefing
 
 Vandaag hebben wij een briefing gehad met Mark, Jort en Willem. Voordat de briefing begon hebben wij zelf een aantal vragen opgesteld zodat we zeker wisten dat we alles vroegen en niks zouden missen. De vragen die wij hebben gesteld staan hieronder. 
