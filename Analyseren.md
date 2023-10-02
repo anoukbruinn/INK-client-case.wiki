@@ -31,7 +31,9 @@ Er zijn 3 userstories. De userstories waar wij aan gaan werken is: [Refactor sta
 
 
 ### Teamcanvas
-<img width="700" alt="Scherm­afbeelding 2023-09-29 om 09 41 54" src="https://github.com/anoukbruinn/INK/assets/112856687/94a8a16d-7311-40fb-8e9b-22a14b85e0f0">
+
+<img width="700" alt="Scherm­afbeelding 2023-10-02 om 10 56 46" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/b1609128-1fdc-427f-a5fe-9bda8edf37cc">
+
 
 ### Datamodel
 
