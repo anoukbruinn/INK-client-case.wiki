@@ -39,6 +39,9 @@ Er zijn 3 userstories. De userstories waar wij aan gaan werken is: [Refactor sta
 
 <img width="700" alt="Scherm­afbeelding 2023-10-02 om 11 01 08" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/ba8851ed-90bb-4b2c-b500-52c0292331a2">
 
+### Sitemap
+
+<img width="700" alt="Scherm­afbeelding 2023-10-02 om 11 02 34" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/3e05f23e-50db-4bc3-b874-c654a299e84f">
 
 
 ### Styleguide
