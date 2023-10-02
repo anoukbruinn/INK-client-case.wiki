@@ -19,9 +19,9 @@ Vandaag hebben wij een briefing gehad met Mark, Jort en Willem. Voordat de brief
 
 Aan de hand van de briefing hebben wij een debriefing geschreven met hierin alle antwoorden van deze vragen + nog extra gestelde vragen. 
 
-<img width="500" alt="Scherm­afbeelding 2023-10-02 om 10 49 59" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/2791fa15-a871-4505-8b43-8bda029dec53">
+<img width="400" alt="Scherm­afbeelding 2023-10-02 om 10 49 59" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/2791fa15-a871-4505-8b43-8bda029dec53">
 
-<img width="500" alt="Scherm­afbeelding 2023-10-02 om 10 50 12" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/13972ca1-ca75-4bbc-850e-62d04faba4cd">
+<img width="400" alt="Scherm­afbeelding 2023-10-02 om 10 50 12" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/13972ca1-ca75-4bbc-850e-62d04faba4cd">
 
 ### Userstories
 
