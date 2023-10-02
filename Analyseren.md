@@ -17,9 +17,11 @@ Vandaag hebben wij een briefing gehad met Mark, Jort en Willem. Voordat de brief
 
 ### Debriefing
 
-Aan de hand van de briefing hebben wijeen debriefing geschreven met hierin alle antwoorden van deze vragen + nog extra gestelde vragen. 
+Aan de hand van de briefing hebben wij een debriefing geschreven met hierin alle antwoorden van deze vragen + nog extra gestelde vragen. 
 
-[Debriefing - INK - LamaLama.pdf](https://github.com/anoukbruinn/INK/files/12762210/Debriefing.-.INK.-.LamaLama.pdf)
+<img width="637" alt="Scherm­afbeelding 2023-10-02 om 10 49 59" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/2791fa15-a871-4505-8b43-8bda029dec53">
+
+<img width="637" alt="Scherm­afbeelding 2023-10-02 om 10 50 12" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/13972ca1-ca75-4bbc-850e-62d04faba4cd">
 
 ### Userstories
 
