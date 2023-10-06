@@ -2,7 +2,7 @@
 
 Aan mij was de opdracht om een about page te maken voor INK. Ik heb hiervoor een design gemaakt gebaseerd op de bestaande homepage. Het design heb ik gemaakt in Goodnotes op mijn ipad.
  
-<img width="700" alt="Scherm­afbeelding 2023-10-06 om 14 47 48" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/bae01ef7-f801-4598-b1b2-ee88810be062">
+<img width="500" alt="Scherm­afbeelding 2023-10-06 om 14 47 48" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/bae01ef7-f801-4598-b1b2-ee88810be062">
 
 Ik heb besloten om als eerste dit design ook nog statisch te maken. Zodat we alvast konden zien hoe dit er online uitzag. 
 
@@ -10,7 +10,7 @@ Ik heb besloten om als eerste dit design ook nog statisch te maken. Zodat we alv
 
 Voordat ik dit heb gemaakt heb ik een breakdownschets gemaakt. 
 
-<img width="700" alt="Scherm­afbeelding 2023-10-06 om 14 48 53" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/b65e6e67-a117-4ca6-bcbc-0485601d0d34">
+<img width="500" alt="Scherm­afbeelding 2023-10-06 om 14 48 53" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/b65e6e67-a117-4ca6-bcbc-0485601d0d34">
 
 ## Figmaschetsen
 
@@ -18,7 +18,9 @@ Hierna hebben wij alle schetsen gemaakt in Figma.
 
 Hier is het figmabestand te zien van de pagina die ik heb gedisgned.
  
-<img width="714" alt="Scherm­afbeelding 2023-10-06 om 14 49 57" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/a3bbcf30-b3e8-43ff-89ee-e29ba993ee9d">
+<img width="400" alt="Scherm­afbeelding 2023-10-06 om 14 49 57" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/a3bbcf30-b3e8-43ff-89ee-e29ba993ee9d">
+
+### Link naar figma
 
 [FIGMA INK ](https://www.figma.com/file/LOKVEqcU4llfD98UviH1WQ/INK---Lama--Lama?type=design&node-id=0-1&mode=design&t=XC2wcKNSDBXqClvV-0)
 
