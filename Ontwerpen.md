@@ -24,3 +24,8 @@ Hier is het figmabestand te zien van de pagina die ik heb gedisgned.
 
 [FIGMA INK ](https://www.figma.com/file/LOKVEqcU4llfD98UviH1WQ/INK---Lama--Lama?type=design&node-id=0-1&mode=design&t=XC2wcKNSDBXqClvV-0)
 
+## Nieuw design about page
+
+Ik heb het design die ik had gemaakt wat aangepast. Er is alleen wat toegevoegd. Dit is het nieuwe design,
+<img width="400" alt="Scherm­afbeelding 2023-10-08 om 15 02 06" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/87027523-11ff-46e9-9812-b3d84fadf7a1">
+
