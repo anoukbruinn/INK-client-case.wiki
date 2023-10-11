@@ -29,3 +29,11 @@ Hier is het figmabestand te zien van de pagina die ik heb gedisgned.
 Ik heb het design die ik had gemaakt wat aangepast. Er is alleen wat toegevoegd. Dit is het nieuwe design,
 <img width="400" alt="Scherm­afbeelding 2023-10-08 om 15 02 06" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/87027523-11ff-46e9-9812-b3d84fadf7a1">
 
+## Uiteindelijke design
+
+
+Na wat kijken hebben we toch nog besloten om een ander design te doen. 
+
+<img width="1203" alt="Scherm­afbeelding 2023-10-11 om 17 22 17" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/61aabc3d-4c66-436d-834c-bfbfe366df4c">
+
+
