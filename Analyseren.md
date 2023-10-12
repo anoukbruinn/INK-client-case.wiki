@@ -53,3 +53,7 @@ Er zijn 3 userstories. De userstories waar wij aan gaan werken is: [Refactor sta
 <img width="700" alt="Scherm­afbeelding 2023-09-29 om 09 37 31" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/f2b563cd-be7c-4a7d-9a89-a981f225f744">
 
 In de styleguide staan alle codes van de kleuren die wij gaan gebruiken. Daarnaast staan hier alle iconen, buttons, logo en de typografie in.
+
+### Welk CMS 
+
+Aan het begin van dit project hadden wij een probleem met het uitkiezen voor welk CMS we mee gaan werken.
