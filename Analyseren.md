@@ -56,4 +56,7 @@ In de styleguide staan alle codes van de kleuren die wij gaan gebruiken. Daarnaa
 
 ### Welk CMS 
 
-Aan het begin van dit project hadden wij een probleem met het uitkiezen voor welk CMS we mee gaan werken.
+Aan het begin van dit project hadden wij een probleem met het uitkiezen voor welk CMS we mee gaan werken. We hadden gekozen voor Prismiq, uiteindelijk kwamen we erachter dat dit eigenlijk helemaal niet handig was, omdat wij hier niet makkelijk mee samen konden werken. Wij hebben daarom besloten om toch met Hygraph te gaan werken. 
+
+### Content
+
