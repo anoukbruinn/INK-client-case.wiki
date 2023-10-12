@@ -56,7 +56,11 @@ In de styleguide staan alle codes van de kleuren die wij gaan gebruiken. Daarnaa
 
 ### Welk CMS 
 
-Aan het begin van dit project hadden wij een probleem met het uitkiezen voor welk CMS we mee gaan werken. We hadden gekozen voor Prismiq, uiteindelijk kwamen we erachter dat dit eigenlijk helemaal niet handig was, omdat wij hier niet makkelijk mee samen konden werken. Wij hebben daarom besloten om toch met Hygraph te gaan werken. 
+Aan het begin van dit project hadden we een probleem met het uitkiezen voor welk CMS we meegaan werken. We hadden gekozen voor Prismiq, uiteindelijk kwamen we erachter dat dit eigenlijk helemaal niet handig was, omdat we hier niet makkelijk mee samen konden werken. Wij hebben daarom besloten om toch met Hygraph te gaan werken. Zo konden we met meerdere tegelijk onze eigen content aanpassen. En was dit veel makkelijker werken
 
 ### Content
+
+Wij hebben weinig tot geen content gekregen van onze opdrachtgever. Daarom heb ik met behulp van ChatGPT wat content bij elkaar geraapt. Op deze manier hebben wij alsnog aardig wat content gekregen voor de website.
+
+<img width="700" alt="Scherm­afbeelding 2023-10-12 om 14 17 22" src="https://github.com/anoukbruinn/INK-client-case/assets/112856687/f1782d3a-8f00-42fd-b3c3-e0cc11463e95">
 
