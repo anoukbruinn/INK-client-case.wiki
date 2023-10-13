@@ -11,4 +11,4 @@ We hebben hier de puntjes op de i gezet voor het werk wat we wilden laten zien.
 
 ### Feedback
 
-Wij hebben van de opdrachtgever wat feedback gekregen. Zij gaan ons deze toesturen via slack. 
+Tijdens het gesprek met de opdrachtgever hebben we nog niet zoveel feedback gehad.Zij gaan ons nog meer toesturen via slack.  
