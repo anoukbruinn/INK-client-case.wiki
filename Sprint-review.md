@@ -11,4 +11,4 @@ We hebben hier de puntjes op de i gezet voor het werk wat we wilden laten zien.
 
 ### Feedback
 
-Tijdens het gesprek met de opdrachtgever hebben we nog niet zoveel feedback gehad.Zij gaan ons nog meer toesturen via slack.  
+Tijdens het gesprek met de opdrachtgever hebben we nog niet zoveel feedback gehad.Zij gaan ons nog meer toesturen via slack.  Onze opdrachtgever heeft te weinig tijd om feedback aan ons te geven. Joost heeft gebeld met onze opdrachtgever en hun hebben verteld dat ze weinig tijd hebben en nu gaan kijken of iemand anders het kan overnemen.
